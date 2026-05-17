@@ -1,2 +1,8 @@
 # riversgg
-Le dije a gemini , que necesitaba practicarl sql a lo que el me empezo a decir , para que sea mas interactivo podemos hacerlo de algo que te guste mucho. Cree un Data base (Su equipo de futbol de mi streaming favorita , Rivers gg (
+
+Le dije a Gemini que necesitaba practicar SQL, a lo que me empezó a decir que, para que fuera más interactivo, podíamos hacerlo de algo que me gustara mucho. Así que creé una Base de Datos de PIO FC, el equipo de fútbol de mi streamer favorita: Rivers GG.
+
+## Tech Stack
+* **Database Engine:** PostgreSQL
+* **Administration Tool:** pgAdmin 4
+* **Language:** SQL (Structured Query Language)
